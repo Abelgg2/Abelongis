@@ -1,5 +1,7 @@
 # Letras para Amazon Music
 
+**Español** · [English](README.en.md)
+
 Extensión de Chrome que muestra la letra de la canción que suena en el reproductor
 web de Amazon Music, **sincronizada en tiempo real** y con un estilo de pantalla
 completa parecido al de Apple Music, incluida la animación **palabra por palabra**.

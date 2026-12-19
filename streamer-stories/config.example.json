@@ -1,0 +1,13 @@
+{
+  "twitch_client_id": "TU_CLIENT_ID",
+  "twitch_client_secret": "TU_CLIENT_SECRET",
+  "days": 7,
+  "clips_per_streamer": 5,
+  "min_views": 50,
+  "min_seconds": 8,
+  "max_seconds": 60,
+  "output_dir": "output",
+  "streamers": [
+    {"login": "ejemplo_streamer", "permission": "Aprobado por Discord el 2026-12-01 (guardar captura)"}
+  ]
+}
